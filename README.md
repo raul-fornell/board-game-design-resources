@@ -198,6 +198,15 @@ Tools I have or would like to buy because can help with the prototyping. I also 
 
 - [Brother Scan & Cut](https://sewingcraft.brother.eu/en/products/machines/scanncut)
 - [Corner cutter](https://cultpens.com/products/sun-star-kadomaru-pro-black-corner-cutter)
+- [Cricut](https://cricut.com/) Cutting machines that cut cards, tokens, boards and stickers from your digital designs, with print-then-cut support.
+- [Bambu Lab A1 mini](https://bambulab.com/en/a1-mini) Small, simple and affordable 3D printer to make custom meeples, tokens, card holders and box inserts.
+- [Silhouette Cameo](https://www.silhouetteamerica.com/) The main alternative to Cricut, some people prefer its software.
+- [Rotary paper trimmer](https://www.dahle.com/) Fast and straight cuts for card sheets, probably the most used tool when making prototypes.
+- [Laminator](https://www.fellowes.com/) Makes boards and player aids more durable, and lets you write on them with dry-erase markers for roll and writes.
+- [Card sleeves](https://www.ultrapro.com/) Put a paper print in front of an old card and it shuffles like a real deck, no need to print on cardstock.
+- [xTool](https://www.xtool.com/) and [Glowforge](https://glowforge.com/) Laser cutters for wooden tokens, boards and inserts. A step above a Cricut in materials and precision.
+- [Circle and shape punches](https://www.fiskars.com/) Quick round tokens out of cardboard, no machine needed.
+- [Color laser printer](https://en.wikipedia.org/wiki/Laser_printing) Cheaper per page than inkjet, and the toner doesn't smudge when handling the cards.
   
 ## Magazines
 
