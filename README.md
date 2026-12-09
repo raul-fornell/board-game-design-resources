@@ -78,6 +78,7 @@ Online services where you can print your designs in cardboard, create custom com
 Websites where you can find icons for board game prototyping.
 
 - <https://game-icons.net/>
+- <https://thenounproject.com/> Huge library of simple icons, useful when game-icons.net doesn't have what you need.
 
 ## Virtual worlds
 
@@ -86,6 +87,9 @@ Tools to play, create and test board games in a virtual or digital space.
 - <https://www.tabletopsimulator.com/>
 - <https://en.boardgamearena.com/>
 - <https://screentop.gg/>
+- <https://tabletopia.com/> Browser-based alternative to Tabletop Simulator, with tools to upload and publish your own games.
+- <https://vassalengine.org/> Free and open source game engine, very popular for wargames.
+- <https://playingcards.io/> Free browser tables to quickly test card games with friends, no install needed.
 
 ## Designer's talks
 
@@ -130,6 +134,9 @@ Software that helps to design or prototype games.
 - [Old Flash version](https://github.com/DleanJeans/Machinations) Simpler, but just works and doesn't need internet. Probably you will need like me, an open source player emulator like [Ruffle](https://ruffle.rs/)
 - <https://www.figma.com/> I specially like the visual components with custom values and variants [explained here](https://help.figma.com/hc/en-us/articles/360038662654-Guide-to-components-in-Figma)
 - <https://www.18xx-maker.com/> Tool for creating specifically 18XX maps.
+- [Game Piece Studio](https://gamepiece.studio/card-game-maker) Browser tool for laying out cards and boards, generating card variants from a spreadsheet-style dataset, and exporting printable prototype sheets. Suggested by [Patryks1](https://github.com/Patryks1).
+- <https://www.nandeck.com/> Free Windows program that generates cards from a script and spreadsheet data. A classic for card prototyping.
+- <https://github.com/andymeneely/squib> Ruby library to generate card sheets in PDF or PNG from code and data, nice if you want your cards under version control.
 
 ## Books
 
@@ -150,6 +157,8 @@ Inspiring books that teach game design, history and also for video games.
 - [Pequeño kit de diseño mecánico (spanish)](https://www.elrefugioeditorial.com/tienda/kit-de-diseno-mecanico)
 - [Pequeño kit de diseño de experiencias (spanish)](https://www.elrefugioeditorial.com/kit-de-diseno-de-experiencias)
 - [Un món de jocs (catalan)](https://sugaareditorial.com/tienda/literatura/didactica/un-mon-de-jocs/)
+- [Building Blocks of Tabletop Game Design](https://doi.org/10.1201/9780429430701) Encyclopedia of board game mechanisms by Geoffrey Engelstein and Isaac Shalev.
+- [Characteristics of Games](https://mitpress.mit.edu/9780262017138/characteristics-of-games/) Analytical look at luck, skill and player interaction, co-written by Richard Garfield.
 
 ## Monetizing
 
@@ -158,6 +167,8 @@ Places where you can try to sell your board games without a publisher. Notice, l
 - <https://gumroad.com/> I found this place for the game [Mini Rogue](https://mountaingold.gumroad.com/l/MiniRogue12), that has been published in physical format years later. I put 2 games there, but didn't sell anything, so I hope somebody else has more luck than me.
 - <https://www.pnparcade.com/> The first print and play gamed I bought here was [Sprawlopolis](https://www.pnparcade.com/products/spawlopolis?_pos=1&_sid=d64f1f461&_ss=r), and I liked so much that bought later the wallet retail version.
 - <https://www.thegamecrafter.com/> I bought here the [Gate](https://www.thegamecrafter.com/games/gate1) solo deckbuilding game and loved the format and quality.
+- <https://itch.io/> Indie marketplace best known for video games, but with an active [tabletop and print and play section](https://itch.io/physical-games). You can sell digital files at a fixed price, free, or pay-what-you-want, and you choose how much of each sale goes to the platform (10% by default).
+- <https://gamefound.com/> Crowdfunding platform specialized in tabletop games, a solid alternative to Kickstarter for board games.
 
 ## Game design dedicated sites
 
@@ -166,16 +177,20 @@ Blogs, guides, recommendations and many topics and resources related to game des
 - <https://boardgamedesignlab.com/>
 - <https://www.leagueofgamemakers.com/>
 - <https://cardboardedison.com/>
+- [BGG Board Game Design forum](https://boardgamegeek.com/forum/26/boardgamegeek/board-game-design) Long-running design discussion forum, also home of the yearly print and play contests.
+- [r/tabletopgamedesign](https://www.reddit.com/r/tabletopgamedesign/) Active community to get feedback on prototypes, rules and art.
 
 ## Calculators
 
 - <https://www.mathsisfun.com/combinatorics/combinations-permutations-calculator.html>
 - <https://www.mathcelebrity.com/cointoss.php?hts>
 - <https://stattrek.com/online-calculator/hypergeometric>
+- <https://anydice.com/> Dice probability calculator with charts for any combination of dice.
 
 ## Design contests
 
 - <https://cardboardedison.com/contests>
+- <https://www.thegamecrafter.com/contests> Regular design challenges with prizes, run by The Game Crafter.
 
 ## Gadgets
 
